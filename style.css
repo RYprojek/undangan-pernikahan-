@@ -759,15 +759,16 @@ body {
 
     .couple-card {
         padding: 10px 6px;
+        overflow: hidden;
     }
 
-    /* Mengunci tinggi bingkai foto di HP agar pas */
+    /* KUNCI UTAMA: Menggunakan contain agar foto tampil 100% utuh dari kepala sampai kaki tanpa terpotong di HP */
     .couple-card img {
-        height: 190px !important;
+        height: 210px !important;
         width: 100% !important;
-        object-fit: contain !important; /* Menjamin seluruh badan dari kepala sampai kaki terlihat utuh */
-        background-color: #e5d4dc !important; /* Warna latar belakang lembut agar menyatu */
-        object-position: center bottom !important; /* Menjaga posisi kaki tetap kelihatan di bawah */
+        object-fit: contain !important; 
+        background-color: #e5d4dc !important; /* Warna latar belakang lembut yang menyatu dengan studio foto */
+        object-position: center center !important; /* Diposisikan presisi tepat di tengah agar seimbang */
         margin-bottom: 8px;
         border-radius: 70px 70px 8px 8px;
     }
@@ -791,18 +792,22 @@ body {
         margin: 0 2px;
     }
 
-    /* Penyesuaian Galeri di HP */
+    /* ================= GALERI / OUR MOMENTS DI HP ================= */
     .gallery-container {
         gap: 8px;
     }
 
     .gallery-container .g-item {
         height: 220px;
+        object-fit: cover !important;
+        object-position: center center !important; /* Dikunci simetris di tengah agar tidak mencong */
     }
 
     .g-top,
     .g-bottom {
-        height: 200px;
+        height: 220px;
+        object-fit: cover !important;
+        object-position: center center !important; /* Dikunci simetris di tengah */
     }
 
     /* Lokasi & Kartu di HP */
