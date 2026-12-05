@@ -1,4 +1,4 @@
-- {
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -316,14 +316,13 @@ body {
     background: #fffafb;
     border: 1px solid #f0bfd0;
     border-radius: 12px;
-    overflow: hidden; /* Menyembunyikan bagian luar bingkai */
 }
 
 .couple-card img {
     width: 100%;
     height: 380px;
-    object-fit: cover; /* Mengisi penuh bingkai tanpa menyisakan garis abu-abu di pinggir */
-    object-position: center bottom; /* Menjaga posisi kaki agar tetap terlihat di bawah */
+    object-fit: cover;
+    object-position: center bottom;
     border-radius: 160px 160px 10px 10px;
     margin-bottom: 18px;
     display: block;
@@ -466,10 +465,6 @@ body {
     border-bottom-color: #684653;
 }
 
-.location-link:active {
-    transform: scale(0.98);
-}
-
 .btn-maps {
     display: inline-block;
     margin-top: 22px;
@@ -490,25 +485,9 @@ body {
     filter: brightness(1.05);
 }
 
-.btn-maps:active {
-    transform: scale(0.95);
-}
-
-.location-decoration {
-    margin-top: 30px;
-    font-size: 24px;
-    font-style: italic;
-    color: #b86b82;
-}
-
 /* ================= UCAPAN ================= */
 .wishes-section {
     background: #fbdde7;
-}
-
-.wishes-description {
-    color: #9d6278;
-    margin-bottom: 30px;
 }
 
 .wish-form {
@@ -546,70 +525,15 @@ body {
     font-family: inherit;
     font-size: 15px;
     cursor: pointer;
-    transition: background 0.3s ease, transform 0.1s ease, filter 0.3s ease;
 }
 
-.wish-form button:hover {
-    background: #9e556b;
-    filter: brightness(1.05);
-}
-
-.wish-form button:active {
-    transform: scale(0.95);
-}
-
-#wishStatus {
-    font-size: 13px;
-    color: #9d6278;
-    margin-top: 12px;
-    font-style: italic;
-}
-
-.wishes-list {
-    max-width: 600px;
-    margin: 40px auto 0;
-    text-align: left;
-}
-
-.wish-card {
-    background: #fffafb;
-    border: 1px solid #f0bfd0;
-    padding: 20px;
-    margin-bottom: 15px;
-    border-radius: 8px;
-}
-
-.wish-card h4 {
-    font-size: 16px;
-    color: #b86b82;
-    margin-bottom: 6px;
-}
-
-.wish-card p {
-    font-size: 15px;
-    line-height: 1.7;
-    margin: 0;
-}
-
-.wish-card small {
-    display: block;
-    color: #b58296;
-    font-size: 11px;
-    margin-top: 10px;
-}
-
-/* ================= HADIAH & NOMOR REKENING ================= */
+/* ================= HADIAH & REKENING ================= */
 .gift {
     background: #fff0f5;
 }
 
 .shipping {
     background: #fff7f0;
-}
-
-.gift-desc {
-    color: #8c6876;
-    margin-bottom: 30px;
 }
 
 .gift-card {
@@ -621,42 +545,13 @@ body {
     margin: 22px auto;
 }
 
-.bank-name {
-    color: #b86b82;
-    font-weight: bold;
-    letter-spacing: 2px;
-    font-size: 16px;
-}
-
-.rekening-name {
-    font-size: 13px;
-    color: #a18490;
-    margin-top: 14px;
-}
-
 .rekening-number {
-    font-family: Arial, Helvetica, sans-serif !important;
+    font-family: Arial, sans-serif !important;
     font-size: 20px;
     font-weight: bold;
     letter-spacing: 2px;
     color: #684653;
     margin: 8px 0;
-}
-
-.gift-card h4 {
-    color: #684653;
-    font-weight: normal;
-    margin: 6px 0 18px;
-}
-
-#alamatHadiah {
-    font-size: 15px;
-    font-weight: bold;
-    color: #684653;
-    margin: 10px 0 18px;
-    line-height: 1.6;
-    word-break: break-all;
-    overflow-wrap: break-word;
 }
 
 .gift-card button {
@@ -666,17 +561,6 @@ body {
     border-radius: 30px;
     padding: 11px 26px;
     cursor: pointer;
-    font-size: 14px;
-    transition: background 0.3s ease, transform 0.1s ease, filter 0.3s ease;
-}
-
-.gift-card button:hover {
-    background: #9e556b;
-    filter: brightness(1.05);
-}
-
-.gift-card button:active {
-    transform: scale(0.95);
 }
 
 /* ================= PENUTUP ================= */
@@ -698,7 +582,6 @@ body {
     bottom: 20px;
     width: 45px;
     height: 45px;
-    padding: 0;
     border-radius: 50%;
     background: #b86b82;
     border: 3px solid #f5d6df;
@@ -708,24 +591,9 @@ body {
     font-size: 20px;
     cursor: pointer;
     z-index: 9999;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-    transition: transform 0.1s ease;
 }
 
-.music-disc:active {
-    transform: scale(0.92);
-}
-
-.music-disc.playing {
-    animation: spinMusic 3s linear infinite;
-}
-
-@keyframes spinMusic {
-    from { transform: rotate(0deg); }
-    to { transform: rotate(360deg); }
-}
-
-/* ================= RESPONSIF KHUSUS HP (ANDROID / LAYAR KECIL) ================= */
+/* ================= RESPONSIF KHUSUS HP (ANDROID) ================= */
 @media (max-width: 600px) {
     .section {
         padding: 50px 12px;
@@ -736,22 +604,6 @@ body {
         font-size: 34px !important;
     }
 
-    .cover-content h3 {
-        font-size: 16px;
-    }
-
-    .section h2 {
-        font-size: 24px;
-    }
-
-    .section p,
-    .opening p,
-    .closing p,
-    .gift-desc {
-        font-size: 14px;
-    }
-
-    /* Kartu Mempelai Sejajar Rapi di HP & Foto Full Tanpa Garis Abu-abu */
     .couple-container {
         gap: 6px;
         flex-wrap: nowrap !important;
@@ -763,16 +615,19 @@ body {
         overflow: hidden;
     }
 
+    /* TAMPILAN HP: Tinggi disesuaikan & di-zoom sedikit (scale 1.1) dengan fokus ke bagian bawah (kaki) agar kaki tetap terlihat jelas dan tidak terpotong */
     .couple-card img {
-        height: 220px !important;
-        object-fit: cover !important; /* Mengisi penuh tanpa menyisakan garis putih/abu-abu */
-        object-position: center bottom !important; /* Menjaga agar bagian kaki tetap terlihat */
+        height: 250px !important;
+        width: 100% !important;
+        object-fit: cover !important;
+        object-position: center bottom !important;
+        transform: scale(1.1) !important;
         margin-bottom: 8px;
-        border-radius: 80px 80px 8px 8px;
+        border-radius: 70px 70px 8px 8px;
     }
 
     .couple-card h2 {
-        font-size: 14px;
+        font-size: 13px;
         margin-bottom: 6px;
     }
 
@@ -786,43 +641,16 @@ body {
     }
 
     .and-symbol {
-        font-size: 20px;
+        font-size: 18px;
         margin: 0 2px;
     }
 
-    /* Penyesuaian Galeri di HP */
-    .gallery-container {
-        gap: 8px;
-    }
-
-    .gallery-container .g-item {
-        height: 220px;
-    }
-
+    /* GALERI FOTO DI HP: Dikunci normal agar tidak mencong */
+    .gallery-container .g-item,
     .g-top,
     .g-bottom {
-        height: 200px;
-    }
-
-    /* Lokasi & Kartu di HP */
-    .location h2 {
-        font-size: 20px;
-    }
-
-    .event-card,
-    .gift-card {
-        padding: 20px 14px;
-    }
-
-    .rekening-number {
-        font-size: 17px;
-    }
-
-    .music-disc {
-        right: 15px;
-        bottom: 15px;
-        width: 42px;
-        height: 42px;
-        font-size: 18px;
+        height: 220px !important;
+        object-fit: cover !important;
+        object-position: center center !important;
     }
 }
