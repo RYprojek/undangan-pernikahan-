@@ -321,8 +321,7 @@ body {
 .couple-card img {
     width: 100%;
     height: 380px;
-    object-fit: contain;
-    background-color: #c5c5c5;
+    object-fit: cover;
     object-position: center bottom;
     border-radius: 160px 160px 10px 10px;
     margin-bottom: 18px;
@@ -762,17 +761,19 @@ body {
         padding: 10px 6px;
     }
 
+    /* Mengunci tinggi bingkai foto di HP agar pas */
     .couple-card img {
-        height: 200px !important; /* Tinggi disesuaikan agar pas di layar kecil */
-        object-fit: contain !important; /* Mengembalikan foto ke mode utuh (dari kepala sampai kaki terlihat) */
-        background-color: #e5d4dc; /* Warna latar yang selaras dengan tema agar rapi */
-        object-position: center bottom !important; /* Fokus ke bawah agar kaki kelihatan */
+        height: 190px !important;
+        width: 100% !important;
+        object-fit: contain !important; /* Menjamin seluruh badan dari kepala sampai kaki terlihat utuh */
+        background-color: #e5d4dc !important; /* Warna latar belakang lembut agar menyatu */
+        object-position: center bottom !important; /* Menjaga posisi kaki tetap kelihatan di bawah */
         margin-bottom: 8px;
         border-radius: 70px 70px 8px 8px;
     }
 
     .couple-card h2 {
-        font-size: 14px;
+        font-size: 13px;
         margin-bottom: 6px;
     }
 
@@ -786,7 +787,7 @@ body {
     }
 
     .and-symbol {
-        font-size: 20px;
+        font-size: 18px;
         margin: 0 2px;
     }
 
