@@ -316,14 +316,14 @@ body {
     background: #fffafb;
     border: 1px solid #f0bfd0;
     border-radius: 12px;
-    overflow: hidden;
 }
 
 .couple-card img {
     width: 100%;
     height: 380px;
-    object-fit: cover;
-    object-position: center center;
+    object-fit: contain;
+    background-color: #c5c5c5;
+    object-position: center bottom;
     border-radius: 160px 160px 10px 10px;
     margin-bottom: 18px;
     display: block;
@@ -760,23 +760,15 @@ body {
 
     .couple-card {
         padding: 10px 6px;
-        overflow: hidden;
     }
 
     .couple-card img {
-        height: 220px !important;
-        object-fit: cover !important;
+        height: 200px !important; /* Tinggi disesuaikan agar pas di layar kecil */
+        object-fit: contain !important; /* Mengembalikan foto ke mode utuh (dari kepala sampai kaki terlihat) */
+        background-color: #e5d4dc; /* Warna latar yang selaras dengan tema agar rapi */
+        object-position: center bottom !important; /* Fokus ke bawah agar kaki kelihatan */
         margin-bottom: 8px;
-        border-radius: 80px 80px 8px 8px;
-    }
-
-    /* Pengaturan posisi foto agar seimbang di tengah untuk masing-masing kartu */
-    .couple-card:nth-child(1) img {
-        object-position: 50% 50% !important; /* Foto Pria di sebelah kiri */
-    }
-
-    .couple-card:nth-child(3) img {
-        object-position: 50% 50% !important; /* Foto Wanita di sebelah kanan */
+        border-radius: 70px 70px 8px 8px;
     }
 
     .couple-card h2 {
