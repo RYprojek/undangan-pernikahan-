@@ -316,13 +316,14 @@ body {
     background: #fffafb;
     border: 1px solid #f0bfd0;
     border-radius: 12px;
+    overflow: hidden; /* Menyembunyikan bagian luar bingkai */
 }
 
 .couple-card img {
     width: 100%;
     height: 380px;
-    object-fit: cover;
-    object-position: center bottom;
+    object-fit: cover; /* Mengisi penuh bingkai tanpa menyisakan garis abu-abu di pinggir */
+    object-position: center bottom; /* Menjaga posisi kaki agar tetap terlihat di bawah */
     border-radius: 160px 160px 10px 10px;
     margin-bottom: 18px;
     display: block;
@@ -750,7 +751,7 @@ body {
         font-size: 14px;
     }
 
-    /* Kartu Mempelai Sejajar Rapi di HP */
+    /* Kartu Mempelai Sejajar Rapi di HP & Foto Full Tanpa Garis Abu-abu */
     .couple-container {
         gap: 6px;
         flex-wrap: nowrap !important;
@@ -762,19 +763,16 @@ body {
         overflow: hidden;
     }
 
-    /* KUNCI UTAMA: Menggunakan contain agar foto tampil 100% utuh dari kepala sampai kaki tanpa terpotong di HP */
     .couple-card img {
-        height: 210px !important;
-        width: 100% !important;
-        object-fit: contain !important; 
-        background-color: #e5d4dc !important; /* Warna latar belakang lembut yang menyatu dengan studio foto */
-        object-position: center center !important; /* Diposisikan presisi tepat di tengah agar seimbang */
+        height: 220px !important;
+        object-fit: cover !important; /* Mengisi penuh tanpa menyisakan garis putih/abu-abu */
+        object-position: center bottom !important; /* Menjaga agar bagian kaki tetap terlihat */
         margin-bottom: 8px;
-        border-radius: 70px 70px 8px 8px;
+        border-radius: 80px 80px 8px 8px;
     }
 
     .couple-card h2 {
-        font-size: 13px;
+        font-size: 14px;
         margin-bottom: 6px;
     }
 
@@ -788,26 +786,22 @@ body {
     }
 
     .and-symbol {
-        font-size: 18px;
+        font-size: 20px;
         margin: 0 2px;
     }
 
-    /* ================= GALERI / OUR MOMENTS DI HP ================= */
+    /* Penyesuaian Galeri di HP */
     .gallery-container {
         gap: 8px;
     }
 
     .gallery-container .g-item {
         height: 220px;
-        object-fit: cover !important;
-        object-position: center center !important; /* Dikunci simetris di tengah agar tidak mencong */
     }
 
     .g-top,
     .g-bottom {
-        height: 220px;
-        object-fit: cover !important;
-        object-position: center center !important; /* Dikunci simetris di tengah */
+        height: 200px;
     }
 
     /* Lokasi & Kartu di HP */
