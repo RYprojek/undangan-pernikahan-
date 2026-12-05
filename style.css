@@ -485,7 +485,7 @@ body {
     filter: brightness(1.05);
 }
 
-/* ================= UCAPAN ================= */
+/* ================= UCAPAN & KOLOM OUTPUT UCAPAN ================= */
 .wishes-section {
     background: #fbdde7;
 }
@@ -525,6 +525,47 @@ body {
     font-family: inherit;
     font-size: 15px;
     cursor: pointer;
+}
+
+/* Kotak / Kolom Output Ucapan */
+.wishes-list {
+    max-width: 600px;
+    margin: 40px auto 0;
+    padding: 0 15px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.wish-card {
+    background: #ffffff !important;
+    border: 1px solid #f0bfd0 !important;
+    padding: 18px 20px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 10px rgba(184, 107, 130, 0.08);
+}
+
+.wish-card h4 {
+    font-size: 16px;
+    color: #b86b82 !important;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.wish-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #684653 !important;
+    margin: 0 0 10px 0;
+}
+
+.wish-card small {
+    display: block;
+    color: #a18490 !important;
+    font-size: 11px;
+    text-align: right;
+    font-style: italic;
 }
 
 /* ================= HADIAH & REKENING ================= */
@@ -615,15 +656,16 @@ body {
         overflow: hidden;
     }
 
-    /* TAMPILAN HP: Tinggi disesuaikan & di-zoom sedikit (scale 1.1) dengan fokus ke bagian bawah (kaki) agar kaki tetap terlihat jelas dan tidak terpotong */
+    /* TAMPILAN HP: Menggunakan contain agar kepala dan kaki aman terlihat utuh tanpa terpotong */
     .couple-card img {
-        height: 250px !important;
+        height: 230px !important;
         width: 100% !important;
-        object-fit: cover !important;
-        object-position: center bottom !important;
-        transform: scale(1.1) !important;
+        object-fit: contain !important;
+        background-color: #f3e6ec !important;
+        object-position: center center !important;
+        transform: none !important;
         margin-bottom: 8px;
-        border-radius: 70px 70px 8px 8px;
+        border-radius: 30px 30px 8px 8px;
     }
 
     .couple-card h2 {
